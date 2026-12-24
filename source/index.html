@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Crucero Black — 31 Butacas Cama Suite | Crucero del Norte (4040)</title>
+    <meta
+      name="description"
+      content="Recorrido 3D interactivo del servicio Crucero Black interno 4040 de Crucero del Norte. Explorá Piso Superior panorámico, Planta Baja y elegí tu butaca Cama Suite."
+    />
+    <meta name="theme-color" content="#05070c" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Crucero Black" />
+
+    <!-- Open Graph / WhatsApp / Social Previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta
+      property="og:title"
+      content="Crucero Black — Recorrido 3D Cama Suite | Interno 4040"
+    />
+    <meta
+      property="og:description"
+      content="Explorá Planta Baja y Piso Superior en vista cortada 3D y viví la vista real 360° desde cada butaca."
+    />
+    <meta property="og:image" content="./images/og-preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Crucero Black — Recorrido 3D Cama Suite"
+    />
+    <meta
+      name="twitter:description"
+      content="Elegí tu butaca Cama Suite en 3D interactivo · Crucero del Norte."
+    />
+    <meta name="twitter:image" content="./images/og-preview.jpg" />
+
+    <!-- Icons & PWA Manifest -->
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="./icons/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+
+    <!-- Critical Resource Preloads (relative paths for GitHub Pages compatibility) -->
+    <link
+      rel="preload"
+      as="image"
+      href="./images/logo-128.webp"
+      type="image/webp"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./images/cole-640.webp"
+      type="image/webp"
+      media="(max-width: 767px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./images/cole-1024.webp"
+      type="image/webp"
+      media="(min-width: 768px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="fetch"
+      href="./models/crucero_black.glb"
+      crossorigin="anonymous"
+    />
+
+    <!-- Non-blocking Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      />
+    </noscript>
+
+    <!-- Critical inline styles to prevent any white flash before CSS loads -->
+    <style>
+      html,
+      body,
+      #root {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #05070c;
+        color: #f4f4f5;
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
